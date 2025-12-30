@@ -1,0 +1,1022 @@
+### Custom WaveView ADV log file, revision Q-2020.03-SP2-2 (build Oct 29, ) ###
+### created at 19:16:47 on Fri Dec 19 2025 (Linux AMD64) ###
+### Host Name: 2025-ee213sj2-fn51   User ID: centos   PID: 6037   ###
+wv_start_log
+# (0) running in waveview only mode
+# (0) SW_SX_PERL_LIB defined
+# (0) SW_SX_TCL_LIB defined
+# (0) HOME defined
+wv_move_window {Custom WaveView} {} 0 28
+wv_select_window {Custom WaveView} 
+wv_move_window {Custom WaveView} {} 0 28
+wv_press_tool_button {Custom WaveView} {} {OpenWaveform0} 
+wv_move_window {FileDialog} {} 755 253
+wv_move_window {FileDialog} {} 765 257
+wv_select_dialog {FileDialog} 
+wv_select_list_item {FileDialog} {} {FileList} {quan_check.tr0} 9
+wv_dclick_list_item {FileDialog} {} {FileList} {quan_check.tr0} 9
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_list_item {Custom WaveView} {} {sigview} {a<9>} 10
+wv_select_list_item {Custom WaveView} {} {sigview} {a<0>} 1 +shift
+wv_list_context_menu {Custom WaveView} {} {sigview} {a<1>} 2 44 37
+wv_select_list_item {Custom WaveView} {} {sigview} {a<8>} 9
+wv_select_list_item {Custom WaveView} {} {sigview} {a<9>} 10
+wv_select_list_item {Custom WaveView} {} {sigview} {a<1>} 2 +shift
+wv_select_list_item {Custom WaveView} {} {sigview} {a<0>} 1 +shift
+wv_list_context_menu {Custom WaveView} {} {sigview} {a<0>} 1 48 24
+wv_tree_context_menu {Custom WaveView} {} {hierview} 90 22 {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.File Grouping} 
+wv_move_window {WaveformFilesGrouping} {} 693 372
+wv_move_window {WaveformFilesGrouping} {} 703 375
+wv_select_dialog {WaveformFilesGrouping} 
+wv_move_scrollbar {WaveformFilesGrouping} {} {WDFList.HScrollBar} {227}
+wv_close_dialog {WaveformFilesGrouping} 
+wv_select_window {Custom WaveView} 
+wv_tree_context_menu {Custom WaveView} {} {hierview} 106 24 {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_list_context_menu {Custom WaveView} {} {sigview} {a<2>} 3 43 58
+wv_select_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_select_list_item {Custom WaveView} {} {sigview} {a<0>} 1 +shift
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<0>} 30 +ctrl
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<1>} 31 +ctrl
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<2>} 32 +ctrl
+wv_list_context_menu {Custom WaveView} {} {sigview} {shift<1>} 31 137 162
+wv_select_menu_item {Custom WaveView} {} {SigViewPopMenu.Plot Waveform} 
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.LEGEND.WIDTH
+wv_drag_item_to WV1 80 152
+wv_move_wv_item WV1.PANEL1:1.LEGEND.WIDTH 270
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL1:1 2.59036e-10 0.578472
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE17
+wv_select_line WV1.PANEL1:1.LINE17
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL1:1.LINE1
+wv_release_wv_item WV1 48 29
+wv_press_key Delete 301 207
+wv_move_window {Confirmation} {} 854 467
+wv_move_window {Confirmation} {} 864 471
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_window {Custom WaveView} 
+wv_select_list_item {Custom WaveView} {} {sigview} {a<2>} 3
+wv_select_list_item {Custom WaveView} {} {sigview} {a<8>} 9
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<8>} 9
+wv_select_list_item {Custom WaveView} {} {sigview} {a<9>} 10
+wv_select_list_item {Custom WaveView} {} {sigview} {a<9>} 10
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<9>} 10
+wv_drag_enter WV1
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<8>} 9
+wv_select_list_item {Custom WaveView} {} {sigview} {a<8>} 9
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<8>} 9
+wv_drag_enter WV1
+wv_drag_to WV1 58 702
+wv_drag_to WV1 91 744
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<7>} 8
+wv_select_list_item {Custom WaveView} {} {sigview} {a<7>} 8
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<7>} 8
+wv_drag_enter WV1
+wv_drag_to WV1 14 707
+wv_drag_to WV1 67 751
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<6>} 7
+wv_select_list_item {Custom WaveView} {} {sigview} {a<6>} 7
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<6>} 7
+wv_drag_enter WV1
+wv_drag_to WV1 13 646
+wv_drag_to WV1 89 742
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<5>} 6
+wv_select_list_item {Custom WaveView} {} {sigview} {a<5>} 6
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<5>} 6
+wv_drag_enter WV1
+wv_drag_to WV1 60 692
+wv_drag_to WV1 113 749
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<4>} 5
+wv_select_list_item {Custom WaveView} {} {sigview} {a<4>} 5
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<4>} 5
+wv_drag_enter WV1
+wv_drag_to WV1 27 720
+wv_drag_to WV1 49 747
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<3>} 4
+wv_select_list_item {Custom WaveView} {} {sigview} {a<3>} 4
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<3>} 4
+wv_drag_enter WV1
+wv_drag_leave WV1
+wv_drag_enter WV1
+wv_drag_to WV1 106 777
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<2>} 3
+wv_select_list_item {Custom WaveView} {} {sigview} {a<2>} 3
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<2>} 3
+wv_drag_enter WV1
+wv_drag_to WV1 11 649
+wv_drag_to WV1 73 744
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<1>} 2
+wv_select_list_item {Custom WaveView} {} {sigview} {a<1>} 2
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<1>} 2
+wv_drag_enter WV1
+wv_drag_to WV1 13 588
+wv_drag_to WV1 111 695
+wv_drag_to WV1 143 744
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<0>} 1
+wv_select_list_item {Custom WaveView} {} {sigview} {a<0>} 1
+wv_drag_list_item {Custom WaveView} {} {sigview} {a<0>} 1
+wv_drag_enter WV1
+wv_drag_to WV1 15 595
+wv_drag_to WV1 75 659
+wv_drag_to WV1 80 665
+wv_drag_to WV1 123 737
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_select_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_drag_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_drag_enter WV1
+wv_drag_to WV1 60 739
+wv_drag_to WV1 52 735
+wv_drag_leave WV1
+wv_drag_enter WV1
+wv_drag_to WV1 47 753
+wv_drag_to WV1 41 733
+wv_drag_leave WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<2>} 32
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<2>} 32
+wv_drag_list_item {Custom WaveView} {} {sigview} {shift<2>} 32
+wv_drag_enter WV1
+wv_drag_to WV1 2 672
+wv_drag_to WV1 5 674
+wv_drag_to WV1 36 736
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<0>} 30
+wv_drag_list_item {Custom WaveView} {} {sigview} {shift<0>} 30
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<1>} 31
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<1>} 31
+wv_drag_list_item {Custom WaveView} {} {sigview} {shift<1>} 31
+wv_drag_enter WV1
+wv_drag_to WV1 13 670
+wv_drag_to WV1 23 679
+wv_drag_to WV1 45 702
+wv_drag_to WV1 60 742
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<0>} 30
+wv_select_list_item {Custom WaveView} {} {sigview} {shift<0>} 30
+wv_drag_list_item {Custom WaveView} {} {sigview} {shift<0>} 30
+wv_drag_enter WV1
+wv_drag_to WV1 23 665
+wv_drag_to WV1 41 682
+wv_drag_to WV1 50 690
+wv_drag_to WV1 78 737
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_select_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_drag_list_item {Custom WaveView} {} {sigview} {b<3>} 14
+wv_drag_enter WV1
+wv_drag_to WV1 13 741
+wv_drag_to WV1 25 747
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {b<2>} 13
+wv_select_list_item {Custom WaveView} {} {sigview} {b<2>} 13
+wv_drag_list_item {Custom WaveView} {} {sigview} {b<2>} 13
+wv_drag_enter WV1
+wv_drag_to WV1 12 729
+wv_drag_to WV1 38 745
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {b<1>} 12
+wv_select_list_item {Custom WaveView} {} {sigview} {b<1>} 12
+wv_drag_list_item {Custom WaveView} {} {sigview} {b<1>} 12
+wv_drag_enter WV1
+wv_drag_to WV1 13 715
+wv_drag_to WV1 43 736
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {b<0>} 11
+wv_select_list_item {Custom WaveView} {} {sigview} {b<0>} 11
+wv_drag_list_item {Custom WaveView} {} {sigview} {b<0>} 11
+wv_drag_enter WV1
+wv_drag_to WV1 79 697
+wv_drag_to WV1 86 703
+wv_drag_to WV1 130 738
+wv_drop_on WV1
+wv_select_menu_item {Custom WaveView} {} {AxisZoom.Full UnZoom} 
+wv_select_menu_item {Custom WaveView} {} {AxisZoom.Y Zoom to Fit} 
+wv_select_window {Custom WaveView} 
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE1
+wv_select_line WV1.PANEL1:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL17:1.LINE1
+wv_release_wv_item WV1 39 700
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LEGEND
+wv_select_panel WV1.PANEL1:1.LEGEND
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE1
+wv_select_line WV1.PANEL1:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL17:1.LINE1
+wv_release_wv_item WV1 32 703
+wv_select_waveview 1 {waveview 1}
+wv_waveview_context_menu WV1.PANEL14:1.LINE1
+wv_select_menu_item {Custom WaveView} {} {AxisCursor.Add Cursor} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL4:1 8.80763e-10 2.35294e-07
+wv_select_panel WV1.PANEL4:1 8.80763e-10 2.35294e-07 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL4:1 9.82512e-10 1.17647e-07
+wv_select_panel WV1.PANEL4:1 9.82512e-10 1.17647e-07 btnup
+wv_select_window {Custom WaveView} 
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xbf_out<0>(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_select_window {Custom WaveView} 
+wv_select_waveview 1 {waveview 1}
+wv_waveview_context_menu WV1.PANEL1:1.LEGEND
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 87 11 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<0>} 0
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<0>} 0
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<0>} 0
+wv_drag_enter WV1
+wv_drag_to WV1 5 332
+wv_drag_to WV1 17 318
+wv_drag_to WV1 32 298
+wv_drag_to WV1 47 269
+wv_drag_to WV1 50 264
+wv_drag_to WV1 58 234
+wv_drag_to WV1 58 236
+wv_drag_to WV1 62 275
+wv_drag_to WV1 63 282
+wv_drag_to WV1 70 312
+wv_drag_to WV1 72 322
+wv_drag_to WV1 87 363
+wv_drag_to WV1 97 400
+wv_drag_to WV1 101 416
+wv_drag_to WV1 108 442
+wv_drag_to WV1 110 447
+wv_drag_to WV1 117 479
+wv_drag_to WV1 117 487
+wv_drag_to WV1 128 520
+wv_drag_to WV1 127 519
+wv_drag_to WV1 103 483
+wv_drag_to WV1 96 474
+wv_drag_to WV1 77 441
+wv_drag_to WV1 73 435
+wv_drag_to WV1 72 436
+wv_drag_to WV1 48 445
+wv_drag_to WV1 21 478
+wv_drag_to WV1 21 487
+wv_drag_to WV1 32 520
+wv_drag_to WV1 39 530
+wv_drag_to WV1 59 564
+wv_drag_to WV1 65 575
+wv_drag_to WV1 68 570
+wv_drag_leave WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<3>} 3
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<3>} 3
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<3>} 3
+wv_drag_enter WV1
+wv_drag_to WV1 5 516
+wv_drag_to WV1 10 524
+wv_drag_to WV1 14 530
+wv_drag_to WV1 35 562
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<0>} 4
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<2>} 6
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<2>} 6
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<2>} 6
+wv_drag_enter WV1
+wv_drag_to WV1 14 534
+wv_drag_to WV1 29 537
+wv_drag_to WV1 69 545
+wv_drag_to WV1 118 576
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<1>} 5
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<1>} 5
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<1>} 5
+wv_drag_enter WV1
+wv_drag_to WV1 6 557
+wv_drag_to WV1 80 586
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<0>} 4
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<0>} 4
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<0>} 4
+wv_drag_enter WV1
+wv_drag_to WV1 12 514
+wv_drag_to WV1 33 521
+wv_drag_to WV1 60 551
+wv_drag_to WV1 69 567
+wv_drag_to WV1 79 592
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<3>} 7
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<3>} 3
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<2>} 2
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<2>} 2
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<2>} 2
+wv_drag_enter WV1
+wv_drag_to WV1 10 489
+wv_drag_to WV1 23 492
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<1>} 1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<1>} 1
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<1>} 1
+wv_drag_enter WV1
+wv_drag_to WV1 20 480
+wv_drag_to WV1 42 487
+wv_drag_to WV1 58 511
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<0>} 0
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<0>} 0
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^relu_out<0>} 0
+wv_drag_enter WV1
+wv_drag_to WV1 24 497
+wv_drag_to WV1 68 517
+wv_drag_to WV1 77 521
+wv_drag_to WV1 90 520
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<3>} 7
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<3>} 7
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^shifter_out<3>} 7
+wv_drag_enter WV1
+wv_drag_to WV1 12 541
+wv_drag_to WV1 117 534
+wv_drop_on WV1
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xi0(4)} {0} {+sep=@}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {3}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {7}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {10}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {14}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {17}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {19}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {22}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {24}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {26}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {29}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {31}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {33}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {35}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {36}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {38}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {39}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {40}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {43}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {44}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {46}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {47}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {49}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {50}
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<0>} 19
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<0>} 19
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<0>} 19
+wv_drag_enter WV1
+wv_drag_to WV1 19 562
+wv_drag_to WV1 38 543
+wv_drag_to WV1 48 534
+wv_drag_to WV1 74 511
+wv_drag_to WV1 82 505
+wv_drag_to WV1 100 488
+wv_drag_to WV1 105 479
+wv_drag_to WV1 115 457
+wv_drag_to WV1 118 438
+wv_drag_to WV1 118 428
+wv_drag_to WV1 118 418
+wv_drag_to WV1 118 401
+wv_drop_on WV1
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL14:1.LINE1
+wv_select_line WV1.PANEL14:1.LINE1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<1>} 20
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<1>} 20
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<1>} 20
+wv_drag_enter WV1
+wv_drag_to WV1 1 501
+wv_drag_to WV1 3 497
+wv_drag_to WV1 5 491
+wv_drag_to WV1 38 427
+wv_drag_to WV1 45 416
+wv_drag_to WV1 51 407
+wv_drag_to WV1 61 408
+wv_drag_to WV1 61 417
+wv_drag_to WV1 62 416
+wv_drop_on WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<2>} 21
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<2>} 21
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<2>} 21
+wv_drag_enter WV1
+wv_drag_to WV1 14 410
+wv_drag_to WV1 44 405
+wv_drag_to WV1 51 407
+wv_drop_on WV1
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL16:1.LINE1
+wv_select_line WV1.PANEL16:1.LINE1
+wv_select_window {Custom WaveView} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL10:1 2.32432e-09 -7.77778e-07
+wv_move_wv_item WV1.PANEL10:1.CURSOR1 1117 274
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {22}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {19}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {18}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {17}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {15}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {14}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {13}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {11}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {10}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {8}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {7}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {0}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_select_window {Custom WaveView} 
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.XAXIS1
+wv_move_wv_item WV1.PANEL1:1.CURSOR1 1047 752
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 109 12 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE1
+wv_select_line WV1.PANEL1:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL28:1.LINE1
+wv_release_wv_item WV1 28 730
+wv_tree_context_menu {Custom WaveView} {} {hierview} 123 7 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL9:1 4.96025e-09 -1.33333e-06
+wv_move_wv_item WV1.PANEL9:1.CURSOR1 542 253
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL9:1 6.3911e-09 -1.22222e-06
+wv_move_wv_item WV1.PANEL9:1.CURSOR1 587 252
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL9:1 3.94277e-09 -1.33333e-06
+wv_move_wv_item WV1.PANEL9:1.CURSOR1 510 253
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL9:1 2.95707e-09 -1.33333e-06
+wv_move_wv_item WV1.PANEL9:1.CURSOR1 479 253
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 118 9 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_list_item {Custom WaveView} {} {sigview} {relu_en} 31
+wv_select_list_item {Custom WaveView} {} {sigview} {relu_en} 31
+wv_drag_list_item {Custom WaveView} {} {sigview} {relu_en} 31
+wv_drag_enter WV1
+wv_drag_to WV1 22 349
+wv_drag_to WV1 41 307
+wv_drag_to WV1 45 295
+wv_drag_to WV1 49 276
+wv_drag_to WV1 51 266
+wv_drag_to WV1 52 255
+wv_drag_to WV1 54 243
+wv_drag_to WV1 59 224
+wv_drag_to WV1 61 216
+wv_drag_to WV1 63 206
+wv_drag_to WV1 65 187
+wv_drag_to WV1 67 167
+wv_drag_to WV1 69 148
+wv_drag_to WV1 69 140
+wv_drag_to WV1 71 121
+wv_drag_to WV1 72 112
+wv_drag_to WV1 73 102
+wv_drag_to WV1 74 92
+wv_drag_to WV1 78 74
+wv_drag_to WV1 78 67
+wv_drag_to WV1 79 37
+wv_drag_to WV1 79 24
+wv_drop_on WV1
+wv_select_window {Custom WaveView} 
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 104 12 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_panel WV1.PANEL1:1.LEGEND
+wv_release_wv_item WV1 45 26
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL1:1.LINE1
+wv_release_wv_item WV1 37 29
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL29:1.LINE1
+wv_release_wv_item WV1 34 731
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL1:1.LINE1
+wv_release_wv_item WV1 36 31
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL29:1.LINE1
+wv_release_wv_item WV1 42 728
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE1
+wv_select_line WV1.PANEL1:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL28:1.LINE1
+wv_release_wv_item WV1 36 705
+wv_select_waveview 1 {waveview 1}
+wv_ctrl_select_line WV1.PANEL29:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL8:1 4.9539e-08 2.94118e-07
+wv_select_panel WV1.PANEL8:1 4.9539e-08 2.94118e-07 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL17:1.LEGEND
+wv_select_panel WV1.PANEL17:1.LEGEND
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL14:1 4.70588e-09 0.329412
+wv_drag_item_to WV1 461 358
+wv_move_wv_item WV1.PANEL14:1.CURSOR1 461 358
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL17:1.LINE1
+wv_select_line WV1.PANEL17:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL15:1.LINE1
+wv_release_wv_item WV1 80 382
+wv_select_waveview 1 {waveview 1}
+wv_waveview_context_menu WV1.PANEL15:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_select_menu_item {Custom WaveView} {waveview 1:1} {SignalPopMenu.Delete} 
+wv_move_window {Confirmation} {} 859 467
+wv_move_window {Confirmation} {} 869 471
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE1
+wv_select_line WV1.PANEL1:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL26:1.LINE1
+wv_release_wv_item WV1 30 729
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 5.37997e-08 0.0623649
+wv_select_panel WV1.PANEL18:1 5.37997e-08 0.0623649 btnup
+wv_tree_context_menu {Custom WaveView} {} {hierview} 67 17 {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 51 9 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_tree_context_menu {Custom WaveView} {} {hierview} 175 11 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<0>} 0
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<9>} 9
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<9>} 9
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<9>} 9
+wv_drag_enter WV1
+wv_drag_to WV1 2 532
+wv_drag_to WV1 13 528
+wv_drop_on WV1
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 2.86169e-08 0.605821
+wv_select_panel WV1.PANEL19:1 2.86169e-08 0.605821 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 2.28935e-08 0.647504
+wv_select_panel WV1.PANEL19:1 2.28935e-08 0.647504 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 4.79491e-08 0.480772
+wv_select_panel WV1.PANEL19:1 4.79491e-08 0.480772 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 5.21463e-08 0.355722
+wv_move_wv_item WV1.PANEL19:1.CURSOR1 1206 501
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<9>} 9
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<8>} 8
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<8>} 8
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<8>} 8
+wv_drag_enter WV1
+wv_drag_to WV1 8 521
+wv_drag_to WV1 26 517
+wv_drag_leave WV1
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<3>} 3
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<3>} 3
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^buffered_in<3>} 3
+wv_drag_enter WV1
+wv_drag_to WV1 8 488
+wv_drag_to WV1 29 493
+wv_drag_to WV1 64 510
+wv_drop_on WV1
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL20:1 4.19714e-09 -0.0243043
+wv_select_panel WV1.PANEL20:1 4.19714e-09 -0.0243043 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL20:1 1.07472e-08 -0.0243043
+wv_move_wv_item WV1.PANEL20:1.CURSOR1 555 534
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL20:1 1.88235e-08 -0.0122522
+wv_select_panel WV1.PANEL20:1 1.88235e-08 -0.0122522 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL20:1 2.28299e-08 -0.0122522
+wv_select_panel WV1.PANEL20:1 2.28299e-08 -0.0122522 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL20:1 2.58188e-08 -0.0122522
+wv_select_panel WV1.PANEL20:1 2.58188e-08 -0.0122522 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL20:1 2.91256e-08 -0.0122522
+wv_select_panel WV1.PANEL20:1 2.91256e-08 -0.0122522 btnup
+wv_select_window {Custom WaveView} 
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 104 6 {D0:quan_check.tr0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL8:1 1.469e-08 1.33333e-06
+wv_move_wv_item WV1.PANEL8:1.CURSOR1 617 203
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL7:1 9.9841e-09 0.668889
+wv_move_wv_item WV1.PANEL7:1.CURSOR1 543 197
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL7:1 7.18601e-09 0.668889
+wv_move_wv_item WV1.PANEL7:1.CURSOR1 499 197
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL8:1 9.85692e-09 1.22222e-06
+wv_move_wv_item WV1.PANEL8:1.CURSOR1 541 204
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL8:1 6.61367e-09 3.33333e-07
+wv_select_panel WV1.PANEL8:1 6.61367e-09 3.33333e-07 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL13:1 8.64865e-09 0.816667
+wv_move_wv_item WV1.PANEL13:1.CURSOR1 522 333
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL13:1 1.73609e-08 0.777778
+wv_move_wv_item WV1.PANEL13:1.CURSOR1 659 334
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL13:1 2.33386e-08 0.816667
+wv_select_panel WV1.PANEL13:1 2.33386e-08 0.816667 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL13:1 2.79809e-08 0.777778
+wv_select_panel WV1.PANEL13:1 2.79809e-08 0.777778 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL13:1 3.26868e-08 0.738889
+wv_move_wv_item WV1.PANEL13:1.CURSOR1 900 335
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL12:1 2.13037e-08 0.155556
+wv_select_panel WV1.PANEL12:1 2.13037e-08 0.155556 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 2.58188e-08 0.105619
+wv_move_wv_item WV1.PANEL19:1.CURSOR1 792 507
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 2.30843e-08 0.272362
+wv_move_wv_item WV1.PANEL19:1.CURSOR1 749 503
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {1}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {7}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {10}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {14}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {26}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {29}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {33}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {41}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {46}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {50}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {51}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {53}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {54}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {56}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {57}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {53}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {36}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {19}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {0}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {3}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {20}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {40}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {57}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {40}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {13}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {0}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xbf_in<2>(2)} {0} {+sep=@}
+wv_move_scrollbar {Custom WaveView} {} {hierview.VScrollBar} {2}
+wv_move_scrollbar {Custom WaveView} {} {hierview.VScrollBar} {0}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xbf_in<0>(0)} {0} {+sep=@}
+wv_move_scrollbar {Custom WaveView} {} {hierview.VScrollBar} {2}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xi0(18)} {0} {+sep=@}
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<0>} 19
+wv_select_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<0>} 19
+wv_drag_list_item {Custom WaveView} {} {sigview} {xi0^xi0^sh_n<0>} 19
+wv_drag_enter WV1
+wv_drag_to WV1 18 533
+wv_drag_to WV1 26 517
+wv_drag_to WV1 34 506
+wv_drag_to WV1 46 484
+wv_drag_to WV1 67 439
+wv_drag_to WV1 69 428
+wv_drag_to WV1 73 414
+wv_drag_to WV1 76 405
+wv_drag_to WV1 81 387
+wv_drop_on WV1
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL11:1 1.54531e-08 1.11765e-06
+wv_move_wv_item WV1.PANEL11:1.CURSOR1 629 273
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL11:1 1.35453e-08 8.82353e-07
+wv_move_wv_item WV1.PANEL11:1.CURSOR1 599 275
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL11:1 1.46264e-08 7.64706e-07
+wv_move_wv_item WV1.PANEL11:1.CURSOR1 616 276
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL15:1.LINE1
+wv_select_line WV1.PANEL15:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_waveview_context_menu WV1.PANEL15:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_select_menu_item {Custom WaveView} {waveview 1:1} {SignalPopMenu.Delete} 
+wv_move_window {Confirmation} {} 859 467
+wv_move_window {Confirmation} {} 869 471
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 101 7 {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL1:1.LINE1
+wv_select_line WV1.PANEL1:1.LINE1
+wv_select_waveview 1 {waveview 1}
+wv_shift_select_line WV1.PANEL28:1.LINE1
+wv_release_wv_item WV1 42 733
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL21:1 1.54531e-08 0.108099
+wv_select_panel WV1.PANEL21:1 1.54531e-08 0.108099 btnup
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {3}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {4}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {9}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {13}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {19}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {26}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {30}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {36}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {47}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {53}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {56}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {57}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {41}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {21}
+wv_move_scrollbar {Custom WaveView} {} {sigview.HScrolBar} {0}
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xbf_in<9>(9)} {0} {+sep=@}
+wv_move_scrollbar {Custom WaveView} {} {hierview.VScrollBar} {2}
+wv_move_scrollbar {Custom WaveView} {} {hierview.VScrollBar} {0}
+wv_move_scrollbar {Custom WaveView} {} {hierview.VScrollBar} {2}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)@xrelu<2>(21)} {0} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {AxisCursor.Add H-Cursor} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL28:1 8.2035e-09 0.0383235
+wv_select_panel WV1.PANEL28:1 8.2035e-09 0.0383235 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL28:1 8.64865e-09 0.545785
+wv_select_panel WV1.PANEL28:1 8.64865e-09 0.545785 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL28:1.CURSORX2
+wv_drag_item_to WV1 518 732
+wv_move_wv_item WV1.PANEL28:1.CURSOR2 510 750
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL28:1 7.88553e-09 -0.156854
+wv_select_panel WV1.PANEL28:1 7.88553e-09 -0.156854 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL28:1.CURSOR2
+wv_move_wv_item WV1.PANEL28:1.CURSOR2 507 745
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL28:1.CURSOR2
+wv_drag_item_to WV1 513 741
+wv_move_wv_item WV1.PANEL28:1.CURSOR2 514 741
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL28:1.CURSORX2
+wv_drag_item_to WV1 517 739
+wv_move_wv_item WV1.PANEL28:1.CURSOR2 524 730
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL28:1 8.64865e-09 0.58482
+wv_select_panel WV1.PANEL28:1 8.64865e-09 0.58482 btnup
+wv_select_menu_item {Custom WaveView} {} {AxisCursor.Add Cross-Cursor} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL28:1 7.50397e-09 -0.0397474
+wv_select_panel WV1.PANEL28:1 7.50397e-09 -0.0397474 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.TEXT1
+wv_move_wv_item WV1.TEXT1 519 730
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.TEXT1
+wv_move_wv_item WV1.TEXT1 518 727
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL27:1.CURSOR1
+wv_drag_item_to WV1 627 720
+wv_move_wv_item WV1.PANEL27:1.CURSOR1 583 718
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL26:1.CURSOR1
+wv_drag_item_to WV1 580 696
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 1008 697
+wv_press_key Esc 1066 842
+wv_press_key Esc 1029 838
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL27:1 4.38792e-09 0.662898
+wv_drag_item_to WV1 456 701
+wv_zoom_x WV1.PANEL27:1 4.38792e-09 7.37679e-09
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL24:1 5.10152e-09 0.221845
+wv_move_wv_item WV1.PANEL24:1.CURSOR1 663 629
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL21:1 6.52005e-09 -0.113826
+wv_select_panel WV1.PANEL21:1 6.52005e-09 -0.113826 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 5.65897e-09 0.147691
+wv_select_panel WV1.PANEL19:1 5.65897e-09 0.147691 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 7.07038e-09 0.147691
+wv_select_panel WV1.PANEL19:1 7.07038e-09 0.147691 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 5.74199e-09 0.664242
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 933 467
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 7.16289e-09 0.426979
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 1532 472
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL16:1 6.15237e-09 -0.240641
+wv_move_wv_item WV1.PANEL16:1.CURSOR1 1106 434
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 5.60678e-09 0.606015
+wv_move_wv_item WV1.PANEL19:1.CURSOR1 876 495
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 6.14051e-09 0.731013
+wv_move_wv_item WV1.PANEL19:1.CURSOR1 1101 492
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL19:1 6.65052e-09 0.731013
+wv_move_wv_item WV1.PANEL19:1.CURSOR1 1316 492
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL7:1 6.03139e-09 0.657222
+wv_move_wv_item WV1.PANEL7:1.CURSOR1 1055 200
+wv_ctrl_wheel_down WV1.PANEL9:1 6.39907e-09 -1.33333e-06
+wv_ctrl_wheel_down WV1.PANEL9:1 6.39907e-09 -1.33333e-06
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL8:1 5.17743e-09 4.44444e-07
+wv_select_panel WV1.PANEL8:1 5.17743e-09 4.44444e-07 btnup
+wv_select_menu_item {Custom WaveView} {} {AxisZoom.Full UnZoom} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL25:1 1.43084e-08 0.58507
+wv_move_wv_item WV1.PANEL25:1.CURSOR1 611 651
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 8.39428e-09 0.467804
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 518 680
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 1.2655e-08 0.545981
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 585 678
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL27:1 7.94913e-09 0.116281
+wv_move_wv_item WV1.PANEL27:1.CURSOR1 511 715
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL27:1.CURSOR1
+wv_move_wv_item WV1.PANEL27:1.CURSOR1 516 716
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL6:1 4.38792e-08 0.723333
+wv_move_wv_item WV1.PANEL6:1.CURSOR1 1076 157
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL6:1 2.938e-08 0.738889
+wv_move_wv_item WV1.PANEL6:1.CURSOR1 848 153
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 1.95866e-08 0.0378286
+wv_select_panel WV1.PANEL26:1 1.95866e-08 0.0378286 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 2.04769e-08 -0.0794374
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 708 694
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 2.17488e-08 0.506893
+wv_select_panel WV1.PANEL26:1 2.17488e-08 0.506893 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 3.02067e-08 -0.118526
+wv_select_panel WV1.PANEL26:1 3.02067e-08 -0.118526 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 3.06518e-08 0.702336
+wv_select_panel WV1.PANEL26:1 3.06518e-08 0.702336 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL26:1.CURSOR1
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 861 691
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL26:1.CURSOR1
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 865 679
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL26:1.CURSOR1
+wv_drag_item_to WV1 861 697
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 860 698
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 3.05882e-08 0.624159
+wv_select_panel WV1.PANEL26:1 3.05882e-08 0.624159 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL26:1.CURSOR1
+wv_move_wv_item WV1.PANEL26:1.CURSOR1 859 691
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL26:1 3.06518e-08 0.545981
+wv_select_panel WV1.PANEL26:1 3.06518e-08 0.545981 btnup
+wv_select_window {Custom WaveView} 
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {0} {+sep=@}
+wv_tree_context_menu {Custom WaveView} {} {hierview} 98 7 {D0:quan_check.tr0(0)@toplevel(0)@xi0(0)} {+sep=@}
+wv_select_menu_item {Custom WaveView} {} {FileViewPopMenu.Update WDF} 
+wv_move_window {Confirmation} {} 585 460
+wv_move_window {Confirmation} {} 595 464
+wv_select_dialog {Confirmation} 
+wv_press_button {Confirmation} {} {Ok} 
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL17:1 5.469e-09 0.141876
+wv_select_panel WV1.PANEL17:1 5.469e-09 0.141876 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.03498e-09 0.284813
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 418 475
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 5.27822e-09 0.569686
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 469 469
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 9.9841e-09 0.664643
+wv_select_panel WV1.PANEL18:1 9.9841e-09 0.664643 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 1.22099e-08 0.712122
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 578 466
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL17:1 2.41017e-08 0.473643
+wv_select_panel WV1.PANEL17:1 2.41017e-08 0.473643 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL17:1 2.51192e-08 0.473643
+wv_select_panel WV1.PANEL17:1 2.51192e-08 0.473643 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL17:1 2.81081e-08 0.426247
+wv_move_wv_item WV1.PANEL17:1.CURSOR1 828 446
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.43561e-08 0.807079
+wv_select_panel WV1.PANEL18:1 2.43561e-08 0.807079 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_wv_item WV1.PANEL18:1.CURSOR1
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 761 467
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.11765e-08 0.332292
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 719 474
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.38474e-08 0.522207
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 761 470
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.63275e-08 0.569686
+wv_select_panel WV1.PANEL18:1 2.63275e-08 0.569686 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.33386e-08 0.0474196
+wv_select_panel WV1.PANEL18:1 2.33386e-08 0.0474196 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 2.81081e-08 0.142377
+wv_select_panel WV1.PANEL18:1 2.81081e-08 0.142377 btnup
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL18:1 3.3132e-08 0.284813
+wv_move_wv_item WV1.PANEL18:1.CURSOR1 907 475
+wv_select_waveview 1 {waveview 1}
+wv_select_panel WV1.PANEL17:1 4.27981e-08 0.615829
+wv_move_wv_item WV1.PANEL17:1.CURSOR1 1059 442
+wv_select_window {Custom WaveView} 
+wv_close_window {Custom WaveView} 
+wv_move_window {Confirmation} {} 859 467
+wv_move_window {Confirmation} {} 869 471
+wv_select_dialog {Confirmation} 
+#wv_press_button {Confirmation} {} {Ok} 
+#*WARNING* Can not remove '/home/centos/.cx_hostport/.cx_hostport_2025-ee213sj2-fn51_6037'.

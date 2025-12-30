@@ -1,0 +1,42 @@
+****** HSPICE -- O-2018.09-SP1-1 linux64 (Dec 28 2018) ******
+ Input File: quan_func.sp
+ lic:
+ lic: FLEXlm: SDK_11.6.9.6
+ lic: USER:   centos               HOSTNAME: 2025-ee213sj2-fn51
+ lic: HOSTID: 005056a6e6d8         PID:      16163
+ lic: Using FLEXlm license file:
+ lic: 27020@10.15.89.162
+ lic: Checkout 1 hspice
+ lic: License/Maintenance for hspice will expire on 02-nov-2028/2025.06
+ lic: 4(in_use)/20(total) FLOATING license(s) on SERVER 27020@10.15.89.162
+ lic:
+ init: begin read circuit files, cpu clock= 8.00E-02
+       option search = /home/tools/synopsys/hspice/O-2018.09-SP1-1/hspi
+                         ce/parts/ad
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+ init: end read circuit files, cpu clock= 9.00E-02 peak memory=     273 mb
+ init: begin check errors, cpu clock= 9.00E-02
+ init: end check errors, cpu clock= 1.10E-01 peak memory=     275 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 1.10E-01
+       establish matrix -- done, cpu clock= 1.10E-01 peak memory=     276 mb
+       re-order matrix -- done, cpu clock= 1.30E-01 peak memory=     276 mb
+ init: end setup matrix, cpu clock= 1.30E-01 peak memory=     276 mb
+ dcop: begin dcop, cpu clock= 1.30E-01
+ dcop: end dcop, cpu clock= 1.50E-01 peak memory=     276 mb tot_iter=      14
+ sweep: tran tran0    begin, stop_t=  8.00E-08 #sweeps=**** cpu clock= 1.60E-01
+ tran: time= 8.0000E-09 tot_iter=     636 conv_iter=     234 cpu clock= 7.00E-01
+ tran: time= 1.6000E-08 tot_iter=    1249 conv_iter=     464 cpu clock= 1.22E+00
+ tran: time= 2.4000E-08 tot_iter=    1882 conv_iter=     697 cpu clock= 1.75E+00
+ tran: time= 3.2000E-08 tot_iter=    2600 conv_iter=     961 cpu clock= 2.36E+00
+ tran: time= 4.0000E-08 tot_iter=    3195 conv_iter=    1179 cpu clock= 2.87E+00
+ tran: time= 4.8000E-08 tot_iter=    3750 conv_iter=    1384 cpu clock= 3.11E+00
+ tran: time= 5.6000E-08 tot_iter=    4308 conv_iter=    1590 cpu clock= 3.36E+00
+ tran: time= 6.4000E-08 tot_iter=    4952 conv_iter=    1827 cpu clock= 3.63E+00
+ tran: time= 7.2000E-08 tot_iter=    5602 conv_iter=    2064 cpu clock= 3.90E+00
+ tran: time= 8.0000E-08 tot_iter=    6215 conv_iter=    2294 cpu clock= 4.16E+00
+ sweep: tran tran0    end, cpu clock= 4.16E+00 peak memory=     272 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

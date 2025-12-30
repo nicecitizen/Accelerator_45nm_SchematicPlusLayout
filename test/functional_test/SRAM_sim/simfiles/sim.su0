@@ -1,0 +1,17 @@
+HEADER
+"PSFversion" "1.00"
+"simulator" "HSPICE"
+"version" "O-2018.09-SP1-1 linux64"
+"rundate" "01:24:14 12/19/2025"
+"runtitle" "** sram testbench                                                               "
+"runtype" "Summary Information"
+"op point time" "1.70"
+"op point iterations" "98"
+"total cpu time" "145.39"
+"node value" "invalid"
+"operating point" "invalid"
+"ac analysis" "invalid"
+"dc sweep" "invalid"
+"transient analysis" "invalid"
+TRAILER
+END
